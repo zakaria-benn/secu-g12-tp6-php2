@@ -1,0 +1,134 @@
+/* Feuille de style de l'application (fichier CSS lié par la balise link : cours CSS, slide 21).
+   Une règle CSS = sélecteur + propriété + valeur (cours CSS, slide 22). */
+
+/* ===== Page principale ===== */
+
+/* Sélecteur par id avec # (cours CSS, slide 25).
+   width : largeur (cours CSS, slide 56) ; margin: auto centre horizontalement (cours CSS, slide 58) ;
+   font-family : police d'écriture (cours CSS, slide 41) */
+#table_container {
+	font-family: Calibri, Arial, sans-serif;
+	width: 80%;
+	margin: auto;
+}
+
+/* Sélecteur par élément (cours CSS, slide 24) ;
+   border-collapse fusionne les bordures du tableau (cours CSS, slide 49) */
+table {
+	border-collapse: collapse;
+	width: 100%;
+}
+
+/* Sélecteurs groupés avec une virgule ; border (cours CSS, slide 48 et 49) ;
+   padding : marge intérieure (cours CSS, slide 53) */
+td, th {
+	padding: 8px;
+	border: 1px solid #ddd;
+}
+
+/* background-color : couleur de fond (cours CSS, slide 34) ; color : couleur du texte (cours CSS, slide 33) */
+th {
+	color: white;
+	background-color: #037dc0;
+}
+
+/* Sélecteur par classe avec un point (cours CSS, slide 27).
+   text-align : alignement du texte (cours CSS, slide 44) */
+.col_number, .col_chkbox {
+	width: 10%;
+	text-align: center;
+}
+
+.col_text {
+	width: 35%;
+}
+
+/* Espace résumé : display flex + justify-content: space-between (cours CSS, slides 93 et 94) */
+#container_summary {
+	display: flex;
+	justify-content: space-between;
+	padding: 0 10px;
+	color: #333;
+	background-color: #efefef;
+	border: 1px solid #ddd;
+}
+
+/* Sélecteur hiérarchique : les p à l'intérieur de #container_summary (cours CSS, slide 29) ;
+   margin : marge extérieure (cours CSS, slide 54) */
+#container_summary p {
+	margin: 8px 0;
+}
+
+#container_btn {
+	padding: 10px;
+	text-align: right;
+	border: 1px solid #ddd;
+}
+
+/* Les form sont des blocs ; inline-block permet de les mettre sur la même ligne (cours CSS, slide 62) */
+#container_btn form {
+	display: inline-block;
+}
+
+/* Boutons de la page principale ; font-weight : gras (cours CSS, slide 39) */
+.btn-add, .btn-del, .btn-consol {
+	padding: 6px 8px;
+	border: none;
+	color: white;
+	font-weight: bold;
+}
+
+.btn-add {
+	background-color: #05b505;
+}
+
+.btn-del {
+	background-color: red;
+}
+
+.btn-consol {
+	background-color: #bb8b02;
+}
+
+/* ===== Pages des formulaires (formAdd.php et formDelete.php) ===== */
+
+/* Boîte centrée avec une bordure (cours CSS, slides 48 et 58) */
+#form_container {
+	width: 360px;
+	margin: 20px auto;
+	padding: 10px 20px;
+	border: 2px solid black;
+}
+
+#form_container input {
+	width: 180px;
+}
+
+/* Le bouton Annuler est à côté du bouton principal : inline-block (cours CSS, slide 62) */
+#form_container form {
+	display: inline-block;
+}
+
+/* ===== Page Console Tableau (dataJson.php) ===== */
+
+/* Le bouton Retour est aligné à droite (cours CSS, slide 44) */
+#json_container {
+	width: 600px;
+	margin: 20px auto;
+	padding: 10px 20px;
+	border: 2px solid black;
+	text-align: right;
+}
+
+#json_container p {
+	text-align: left;
+}
+
+/* Bouton commun aux pages des formulaires et de la console */
+.btn-form {
+	padding: 8px 20px;
+	border: none;
+	color: white;
+	font-weight: bold;
+	background-color: #037dc0;
+}
